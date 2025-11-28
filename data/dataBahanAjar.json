@@ -1,0 +1,109 @@
+{
+  "stok": [
+    {
+      "kode": "BA001",
+      "judul": "Pemrograman Web Dasar",
+      "kategori": "Teknik",
+      "upbjj": "UPBJJ Jakarta",
+      "lokasiRak": "A1-01",
+      "harga": 95000,
+      "qty": 20,
+      "safety": 10,
+      "catatanHTML": "<strong>Catatan:</strong> Cetakan edisi 3. Tersedia lampiran online."
+    },
+    {
+      "kode": "BA002",
+      "judul": "Basis Data",
+      "kategori": "Teknik",
+      "upbjj": "UPBJJ Bandung",
+      "lokasiRak": "A2-12",
+      "harga": 120000,
+      "qty": 5,
+      "safety": 8,
+      "catatanHTML": "<em>Perlu restock cepat.</em>"
+    },
+    {
+      "kode": "BA003",
+      "judul": "Manajemen Pendidikan",
+      "kategori": "Manajemen",
+      "upbjj": "UPBJJ Yogyakarta",
+      "lokasiRak": "B1-05",
+      "harga": 80000,
+      "qty": 0,
+      "safety": 3,
+      "catatanHTML": "Tidak ada stok, tunggu pengiriman baru." 
+    },
+    {
+      "kode": "BA004",
+      "judul": "Statistika Terapan",
+      "kategori": "Matematika",
+      "upbjj": "UPBJJ Surabaya",
+      "lokasiRak": "C3-02",
+      "harga": 76000,
+      "qty": 3,
+      "safety": 5,
+      "catatanHTML": "Edisi khusus untuk semester genap." 
+    }
+  ],
+  "upbjjList": [
+    "UPBJJ Jakarta",
+    "UPBJJ Bandung",
+    "UPBJJ Yogyakarta",
+    "UPBJJ Surabaya",
+    "UPBJJ Medan"
+  ],
+  "paket": [
+    {
+      "kode": "PKT001",
+      "nama": "Paket Teknik 1",
+      "rincian": "Pemrograman Web Dasar + Basis Data",
+      "harga": 195000
+    },
+    {
+      "kode": "PKT002",
+      "nama": "Paket Manajemen",
+      "rincian": "Manajemen Pendidikan",
+      "harga": 80000
+    },
+    {
+      "kode": "PKT003",
+      "nama": "Paket Sains",
+      "rincian": "Statistika Terapan",
+      "harga": 76000
+    }
+  ],
+  "tracking": [
+    {
+      "nomorDO": "DO2025-001",
+      "nim": "12014001",
+      "nama": "Ahmad Ramadhan",
+      "ekspedisi": "JNE Regular",
+      "paketKode": "PKT001",
+      "paketNama": "Paket Teknik 1",
+      "tanggalKirim": 1713984000000,
+      "totalHarga": 195000,
+      "progress": [
+        { "ts": 1713987600000, "keterangan": "Order diterima di gudang" },
+        { "ts": 1713991200000, "keterangan": "Diserahkan ke ekspedisi" }
+      ]
+    }
+  ],
+  "pengirimanList": [
+    {
+      "kode": "JNE_REG",
+      "nama": "JNE Regular"
+    },
+    {
+      "kode": "JNE_EXP",
+      "nama": "JNE Express"
+    },
+    {
+      "kode": "TIKI",
+      "nama": "Tiki"
+    },
+    {
+      "kode": "POS_IND",
+      "nama": "POS Indonesia"
+    }
+  ]
+}
